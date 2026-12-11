@@ -1,4 +1,8 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/biodydx/biodydx.r-universe.dev
 	branch = HEAD
+[submodule "brmscuda"]
+	path = brmscuda
+	url = https://github.com/biodydx/brmscuda
+	branch = v0.0.1
